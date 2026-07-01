@@ -1,0 +1,26 @@
+{
+  "name": "vzaps-connector",
+  "version": "0.1.3",
+  "private": true,
+  "description": "Browser extension that connects VZaps pairing flows with WhatsApp Web using explicit user confirmation.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:dev": "node scripts/build.mjs --dev",
+    "build:all": "node scripts/build.mjs --all",
+    "validate": "node scripts/validate.mjs",
+    "validate:dev": "node scripts/build.mjs --dev && node scripts/validate.mjs --dev",
+    "validate:all": "node scripts/build.mjs --all && node scripts/validate.mjs --all",
+    "package": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1",
+    "package:all": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package.ps1 -Mode all"
+  },
+  "keywords": [
+    "vzaps",
+    "connector",
+    "whatsapp",
+    "passkey",
+    "webauthn",
+    "extension"
+  ],
+  "license": "UNLICENSED"
+}
